@@ -41,6 +41,7 @@
         "sq",
         "melanie",
         "giselle",
+        "kalia",
         "hana"
     ],
     "...":{
@@ -54,7 +55,8 @@
     },
     "trixie":{
         "nickname":"The Oldest Cat",
-        "age": 11, 
+        "age": 12, 
+        "year_arrived":2014,
         "weight":"0.252 pounds",
         "role":"Elder",
         "age_number":1,
@@ -62,8 +64,9 @@
     },
     "jaden":{
         "nickname":"The Leading Cat",
-        "age": 10, 
+        "age": 11, 
         "weight":"0.255 pounds",
+        "year_arrived":2015,
         "role":"Elder, Leader",
         "age_number":2,
         "name":"Jaden"
@@ -71,6 +74,7 @@
     "ava":{
         "nickname":"a cat",
         "age": 8, 
+        "year_arrived":2018,
         "weight":"0.272 pounds",
         "role":"Elder",
         "age_number":3,
@@ -321,7 +325,7 @@
     },
     "salem":{
         "nickname":"I just arrived, so I don't have a nickname yet...",
-        "age":"1 month",
+        "age":1,
         "weight":"0.150 pounds",
         "role": "I don't have a job yet, but I might be used as a bowling ball...",
         "age_number":67,
@@ -329,7 +333,7 @@
     },
     "gizmo":{
         "nickname":"I just arrived, so I don't have a nickname yet...",
-        "age":"1 month",
+        "age":1,
         "weight":"0.148 pounds",
         "role": "I don't have a job yet, but I might be used as a bowling ball...",
         "age_number":68,
@@ -337,7 +341,8 @@
     },
     "midnight": {
         "nickname":"The Pumpkin Cat",
-        "age":"1 month",
+        "age":1,
+        "year_arrived":2025,
         "weight":"0.084 pounds",
         "role": "Halloween Cat",
         "age_number":69,
@@ -346,6 +351,7 @@
     "sweet":{
         "nickname":"The Valentines Cat",
         "age":"6 months",
+        "year_arrived":2026,
         "weight":"0.210 pounds",
         "role": "I don't have a job yet...",
         "age_number":70,
@@ -354,6 +360,7 @@
     "sq":{
         "nickname":"I just arrived, so I don't have a nickname yet...",
         "age":"6 months",
+        "year_arrived":2026,
         "weight":"0.348 pounds",
         "role": "I don't have a job yet...",
         "age_number":71,
@@ -361,7 +368,8 @@
     },
     "melanie":{
         "nickname":"A Kitten",
-        "age":"Up to 1 year",
+        "age":"1 year",
+        "year_arrived":2026,
         "weight":"Unweighed",
         "age_number":72,
         "name":"Melanie",
@@ -369,16 +377,26 @@
     },
     "giselle":{
         "nickname":"I just arrived, so I don't have a nickname yet...",
-        "age":"1 day",
+        "age":"3 Months",
         "weight":"0.182 pounds",
+        "year_arrived":2026,
         "age_number":73,
         "name":"Giselle",
         "role": "I just arrived, so I don't have a job yet."
+    },
+    "kalia":{
+        "nickname":"I just arrived, so I don't have a nickname yet...",
+        "age":"1 day",
+        "year_arrived":2026,
+        "age_number":74,
+        "name":"Kalia",
+        "role":"I just arrived, so I don't have a job yet."
     },
     "hana":{
         "nickname":"The Live Cat",
         "name":"Hana",
         "age":8,
+        "year_arrived":2018,
         "age_number":"Live",
         "role":"Live Cat, predator"
     }
