@@ -390,7 +390,8 @@
         "year_arrived":2026,
         "age_number":74,
         "name":"Kalia",
-        "role":"I just arrived, so I don't have a job yet."
+        "role":"I just arrived, so I don't have a job yet.",
+        "weight":"Unweighed"
     },
     "hana":{
         "nickname":"The Live Cat",
@@ -398,7 +399,8 @@
         "age":8,
         "year_arrived":2018,
         "age_number":"Live",
-        "role":"Live Cat, predator"
+        "role":"Live Cat, predator",
+        "weight":"8.4 pounds"
     }
 
 }
