@@ -358,7 +358,7 @@
         "name":"Sweet"
     },
     "sq":{
-        "nickname":"I just arrived, so I don't have a nickname yet...",
+        "nickname":"The Cat With A Last Name",
         "age":"6 months",
         "year_arrived":2026,
         "weight":"0.348 pounds",
@@ -377,7 +377,7 @@
     },
     "giselle":{
         "nickname":"I just arrived, so I don't have a nickname yet...",
-        "age":"3 Months",
+        "age":"<1",
         "weight":"0.182 pounds",
         "year_arrived":2026,
         "age_number":73,
@@ -386,11 +386,20 @@
     },
     "kalia":{
         "nickname":"I just arrived, so I don't have a nickname yet...",
-        "age":"1 day",
+        "age":"<1",
         "year_arrived":2026,
         "age_number":74,
         "name":"Kalia",
         "role":"I just arrived, so I don't have a job yet.",
+        "weight":"Unweighed"
+    },
+    "ginger":{
+        "nickname":"The Soft Cat",
+        "name":"Ginger",
+        "age":"1 day",
+        "year_arrived":2026,
+        "age_number":"Unknown",
+        "role":"Shoulder Pet",
         "weight":"Unweighed"
     },
     "hana":{
@@ -402,5 +411,4 @@
         "role":"Live Cat, predator",
         "weight":"8.4 pounds"
     }
-
 }
